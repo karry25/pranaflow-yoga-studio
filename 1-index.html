@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prana Flow Yoga Studio | Sample Website</title>
+<meta name="description" content="Sample website for a local yoga studio - classes, timings, photos, contact and location.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#top">Prana<span>Flow</span></a>
+  <nav class="nav-links">
+    <a href="#classes">Classes</a>
+    <a href="#timetable">Timetable</a>
+    <a href="#photos">Photos</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <a class="btn btn-green nav-cta" href="https://wa.me/910000000000?text=Hi!%20I%20want%20to%20book%20a%20free%20trial%20class." target="_blank" rel="noopener">Book free class</a>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-content">
+      <p class="hero-kicker">Koregaon Park &middot; Pune &middot; est. 2019</p>
+      <h1>Small batches.<br>Real yoga.</h1>
+      <p class="hero-sub">Twelve mats a class, teachers who know your name, and tea after every morning session.</p>
+      <div class="hero-actions">
+        <a class="btn btn-green" href="https://wa.me/910000000000?text=Hi!%20I%20want%20to%20book%20a%20free%20trial%20class." target="_blank" rel="noopener">Book a free class</a>
+        <a class="btn btn-ghost" href="#timetable">See timings</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FACTS -->
+  <div class="facts">
+    <span>Max 12 per batch</span>
+    <span>First class free</span>
+    <span>Drop-ins &#8377;250</span>
+    <span>Mon - Sat</span>
+  </div>
+
+  <!-- CLASSES -->
+  <section class="section" id="classes">
+    <p class="eyebrow">01 &mdash; Classes</p>
+    <h2>Four ways to practise</h2>
+    <p class="section-sub">Tap a class - the page wears its colour and its row lights up on the timetable.</p>
+    <ol class="class-list">
+      <li class="class-row" data-accent="mint">
+        <span class="chip chip-mint" aria-hidden="true"></span>
+        <div class="class-main">
+          <h3>Hatha</h3>
+          <p>Slow, steady holds. The right first class if you haven't stretched since school.</p>
+        </div>
+        <div class="class-meta"><span>60 min</span><strong>&#8377;1,800/mo</strong></div>
+      </li>
+      <li class="class-row" data-accent="rose">
+        <span class="chip chip-rose" aria-hidden="true"></span>
+        <div class="class-main">
+          <h3>Vinyasa</h3>
+          <p>One breath, one movement. You'll sweat - bring a towel, we mean it.</p>
+        </div>
+        <div class="class-meta"><span>60 min</span><strong>&#8377;2,200/mo</strong></div>
+      </li>
+      <li class="class-row" data-accent="peach">
+        <span class="chip chip-peach" aria-hidden="true"></span>
+        <div class="class-main">
+          <h3>Prenatal</h3>
+          <p>Gentle work for expecting mothers, trimester by trimester, with Anjali (600-hr certified).</p>
+        </div>
+        <div class="class-meta"><span>45 min</span><strong>&#8377;2,000/mo</strong></div>
+      </li>
+      <li class="class-row" data-accent="lav">
+        <span class="chip chip-lav" aria-hidden="true"></span>
+        <div class="class-main">
+          <h3>Nidra &amp; meditation</h3>
+          <p>Lie down, listen, drift. People come for the sleep and stay for everything else.</p>
+        </div>
+        <div class="class-meta"><span>40 min</span><strong>&#8377;1,500/mo</strong></div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- TIMETABLE -->
+  <section class="section section-dark" id="timetable">
+    <p class="eyebrow eyebrow-amber">02 &mdash; Timetable</p>
+    <h2>This week, every week</h2>
+    <p class="section-sub">Same timings Monday to Saturday. Sundays we rest - so should you.</p>
+    <table class="tt">
+      <thead><tr><th>Time</th><th>Class</th><th>Teacher</th><th>How full</th></tr></thead>
+      <tbody>
+        <tr><td class="tt-time">7:00</td><td><span class="chip chip-mint"></span>Hatha</td><td>Meera</td><td><span class="seats">8 of 12 left</span></td></tr>
+        <tr><td class="tt-time">9:00</td><td><span class="chip chip-peach"></span>Prenatal</td><td>Anjali</td><td><span class="seats">5 of 8 left</span></td></tr>
+        <tr><td class="tt-time">18:30</td><td><span class="chip chip-rose"></span>Vinyasa</td><td>Rohan</td><td><span class="seats seats-busy">2 of 12 left</span></td></tr>
+        <tr><td class="tt-time">20:00</td><td><span class="chip chip-lav"></span>Nidra</td><td>Meera</td><td><span class="seats">9 of 12 left</span></td></tr>
+      </tbody>
+    </table>
+    <p class="tt-foot">Hold a mat on WhatsApp: <a href="https://wa.me/910000000000" target="_blank" rel="noopener">+91 00000 00000</a> <span class="sample-tag">sample</span> before 9 pm the night before.</p>
+  </section>
+
+  <!-- PHOTOS -->
+  <section class="section" id="photos">
+    <p class="eyebrow">03 &mdash; Photos</p>
+    <h2>Inside the studio</h2>
+    <p class="section-sub">Tap any photo to view it full size. Stand-in photos - real studio pictures go here.</p>
+    <div class="wall">
+      <button class="photo ph-big" data-caption="The morning batch, mid-class"><img src="p2-class.jpg" alt="Students practising yoga in a class" loading="lazy"></button>
+      <button class="photo" data-caption="Stretch by the window"><img src="p1-stretch.jpg" alt="Woman stretching on a yoga mat by a window" loading="lazy"></button>
+      <button class="photo" data-caption="Outdoor batch, Sunday special"><img src="p3-outdoor.jpg" alt="Yoga class practising outdoors on a beach" loading="lazy"></button>
+      <button class="photo" data-caption="Quiet practice"><img src="p4-quiet.jpg" alt="Woman sitting quietly in meditation" loading="lazy"></button>
+      <button class="photo" data-caption="Tea after morning class"><img src="p5-tea.jpg" alt="A glass cup of herbal tea" loading="lazy"></button>
+    </div>
+  </section>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="lb-close" id="lb-close" aria-label="Close">&times;</button>
+    <div class="lb-body" id="lb-body"></div>
+    <p class="lb-caption" id="lb-caption"></p>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="section section-tint" id="about">
+    <p class="eyebrow">04 &mdash; The studio</p>
+    <div class="about-grid">
+      <div class="about-photo">
+        <img src="p2-class.jpg" alt="A yoga class in session" loading="lazy">
+      </div>
+      <div class="about-text">
+        <h2>Small on purpose</h2>
+        <p>Big gyms sell memberships. We run a room where the teacher notices when you don't show up - and asks why.</p>
+        <ul class="ticks">
+          <li>Mats, blocks and straps, cleaned after every batch</li>
+          <li>Changing room and lockers that actually lock</li>
+          <li>Lemongrass tea after every morning class</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- BREATHE -->
+  <section class="section section-breath" id="breathe">
+    <p class="eyebrow eyebrow-amber">05 &mdash; On us</p>
+    <h2>One minute, on us</h2>
+    <p class="section-sub">This is how every class starts. Follow the circle - in through the nose, out slow.</p>
+    <div class="breath-box">
+      <div class="breath-ring"><div class="breath-circle" id="breath-circle"></div></div>
+      <p class="breath-word" id="breath-word">Ready?</p>
+    </div>
+    <p class="breath-note">4 counts in &middot; 4 hold &middot; 4 out. Three rounds and your shoulders drop - that is the whole trick.</p>
+  </section>
+
+  <!-- VISIT -->
+  <section class="section" id="visit">
+    <p class="eyebrow">05 &mdash; Visit</p>
+    <h2>Come by, or just message</h2>
+    <div class="visit-grid">
+      <div class="visit-info">
+        <p class="visit-addr">2nd floor, Sample Plaza, Lane 5,<br>Koregaon Park, Pune 411001</p>
+        <p class="visit-line"><strong>Hours</strong> Mon - Sat, 6:30 am - 9 pm</p>
+        <p class="visit-line"><strong>Phone</strong> <a href="https://wa.me/910000000000" target="_blank" rel="noopener">+91 00000 00000</a> <span class="sample-tag">sample</span></p>
+        <p class="visit-line"><strong>Email</strong> <a href="mailto:hello@example.com">hello@example.com</a> <span class="sample-tag">sample</span></p>
+        <a class="btn btn-green btn-big" href="https://wa.me/910000000000?text=Hi!%20I%20have%20a%20question%20about%20classes." target="_blank" rel="noopener">Message the studio</a>
+      </div>
+      <a class="map-card" href="https://www.google.com/maps/search/?api=1&query=Koregaon+Park+Pune" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor" aria-hidden="true"><path d="M12 2a7.5 7.5 0 0 0-7.5 7.5c0 5.4 6.6 11.6 6.9 11.9a.9.9 0 0 0 1.2 0c.3-.3 6.9-6.5 6.9-11.9A7.5 7.5 0 0 0 12 2zm0 10.2a2.8 2.8 0 1 1 0-5.6 2.8 2.8 0 0 1 0 5.6z"/></svg>
+        <span class="map-card-text">Lane 5, Koregaon Park</span>
+        <span class="map-card-link">Open in Google Maps &nearr;</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p><strong>Prana Flow Yoga Studio</strong> is a SAMPLE website - the studio, teachers, prices, phone and email are placeholders for demonstration only.</p>
+  <p class="credits">Photos: <a href="https://www.flickr.com/photos/47022937@N03/4439499511" target="_blank" rel="noopener">GoToVan, CC BY 2.0</a> &middot; Shixart1985 &amp; Nenad Stojkovic, CC BY 2.0 &middot; PagesAndPathsPH &amp; DimiTalen, CC0 &middot; via Flickr &amp; Wikimedia Commons. Site by Kareena Jahagirdar.</p>
+</footer>
+
+<a class="wa-float" href="https://wa.me/910000000000?text=Hi!" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2.6-1.2 1.1-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.2-.9-.3-1.5-.6-2.7-1.1-4.5-3.8-4.6-4-.2-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.2.5-.3.7-.3h.5c.2 0 .4-.1.6.4l.8 1.8c.1.1.1.3 0 .5-.4.9-.8.9-.6 1.3a6.7 6.7 0 0 0 3.3 2.9c.2.1.4.1.5-.1.2-.1.6-.7.8-.9.2-.2.4-.2.6-.1.2.1 1.5.7 1.7.8.3.1.5.2.6.3 0 .1 0 .6-.3 1.5z"/></svg>
+</a>
+
+<script>
+(function(){
+  var lb=document.getElementById('lightbox'),
+      body=document.getElementById('lb-body'),
+      cap=document.getElementById('lb-caption');
+  document.querySelectorAll('.photo').forEach(function(item){
+    item.addEventListener('click',function(){
+      body.innerHTML='';
+      var img=item.querySelector('img');
+      if(img){var c=img.cloneNode();c.removeAttribute('loading');body.appendChild(c);}
+      cap.textContent=item.getAttribute('data-caption');
+      lb.classList.add('open');
+    });
+  });
+  function close(){lb.classList.remove('open');}
+  document.getElementById('lb-close').addEventListener('click',close);
+  lb.addEventListener('click',function(e){if(e.target===lb)close();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+
+  document.querySelectorAll('.class-row').forEach(function(row){
+    row.addEventListener('click',function(){
+      var was=row.classList.contains('selected');
+      document.querySelectorAll('.class-row').forEach(function(r){r.classList.remove('selected');});
+      document.querySelectorAll('.tt tbody tr').forEach(function(r){r.classList.remove('selected');});
+      if(was){document.body.removeAttribute('data-accent');return;}
+      row.classList.add('selected');
+      var acc=row.getAttribute('data-accent');
+      document.body.setAttribute('data-accent',acc);
+      document.querySelectorAll('.tt tbody tr').forEach(function(r){
+        if(r.querySelector('.chip-'+acc)) r.classList.add('selected');
+      });
+    });
+  });
+
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+    },{threshold:.1});
+    document.querySelectorAll('.class-row,.photo,.tt,.about-grid,.visit-grid').forEach(function(el){
+      el.classList.add('will-in');io.observe(el);
+    });
+
+  }
+
+  // breathing widget: box breathing 4-4-4, starts when visible
+  (function(){
+    var c=document.getElementById('breath-circle'), w=document.getElementById('breath-word');
+    if(!c||!w) return;
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches){w.textContent='In 4 - hold 4 - out 4';return;}
+    var phases=[['Breathe in',4000,'in'],['Hold',4000,'hold'],['Breathe out',4000,'out']],i=0,timer=null;
+    function step(){
+      var p=phases[i%3]; w.textContent=p[0];
+      c.className='breath-circle '+p[2];
+      i++; timer=setTimeout(step,p[1]);
+    }
+    if('IntersectionObserver' in window){
+      var io2=new IntersectionObserver(function(es){
+        es.forEach(function(e){
+          if(e.isIntersecting){ if(!timer) step(); }
+          else { clearTimeout(timer); timer=null; c.className='breath-circle'; w.textContent='Ready?'; }
+        });
+      },{threshold:.4});
+      io2.observe(document.getElementById('breathe'));
+    } else step();
+  })();
+})();
+</script>
+<script>
+if(location.search.indexOf('demo')>=0){window.addEventListener('load',function(){
+  var S=function(ms){return new Promise(function(r){setTimeout(r,ms);});};
+  var go=function(sel){var el=document.querySelector(sel);if(el)window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-60,behavior:'smooth'});};
+  (async function(){
+    await S(4000); go('#classes');
+    await S(2200); var rows=document.querySelectorAll('.class-row'); if(rows[1])rows[1].click();
+    await S(1600); go('#timetable');
+    await S(2400); go('#photos');
+    await S(1800); var ph=document.querySelector('.photo'); if(ph)ph.click();
+    await S(2000); var c=document.getElementById('lb-close'); if(c)c.click();
+    await S(800); go('#breathe');
+    await S(9000); go('#visit');
+    await S(2200); window.scrollTo({top:0,behavior:'smooth'});
+  })();
+});}
+</script>
+
+</body>
+</html>
